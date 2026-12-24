@@ -82,6 +82,6 @@
     "@shgysk8zer0/importmap": "^1.8.1",
     "@shgysk8zer0/polyfills": "^0.8.6",
     "eslint": "^10.0.2",
-    "rollup": "^4.59.0"
+    "rollup": "^5.1.0"
   }
 }
